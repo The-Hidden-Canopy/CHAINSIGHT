@@ -1,5 +1,23 @@
 # CHAINSIGHT
 
+[English](#english-overview) · [简体中文](#简体中文) · [日本語](#日本語) · [Français](#français)
+
+### English overview
+
+CHAINSIGHT is a simulation-first platform for industrial operations planning. It evaluates plans against explicit constraints and records outcomes for verification and replay. The public implementation does not control equipment.
+
+### 简体中文
+
+CHAINSIGHT 是一个以仿真为先的工业运营规划平台。它依据明确的约束评估方案，并记录结果以供核验和回放。公开实现不控制设备。
+
+### 日本語
+
+CHAINSIGHT は、シミュレーションを軸にした産業オペレーションの計画基盤です。明示した制約に照らして計画を評価し、検証や再生のために結果を記録します。公開実装は機器を制御しません。
+
+### Français
+
+CHAINSIGHT est une plateforme de planification des opérations industrielles centrée sur la simulation. Elle évalue les plans au regard de contraintes explicites et consigne les résultats pour les vérifier et les rejouer. L’implémentation publique ne commande pas les équipements.
+
 CHAINSIGHT is The Hidden Canopy's standalone industrial operations world for
 simulation, planning, governance, bounded execution, verification, and replay.
 
